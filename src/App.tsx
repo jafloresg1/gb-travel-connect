@@ -13,6 +13,7 @@ import CatalogAdmin from "./pages/CatalogAdmin.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import Privacidad from "./pages/Privacidad.tsx";
 import MetaPixelTracker from "./components/MetaPixelTracker";
+import Xcaret from "./pages/Xcaret";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
         <Routes>
           <Route path="/privacidad" element={<Privacidad />} />
           <Route path="/" element={<Index />} />
+          <Route path="/xcaret" element={<Xcaret />} />
           <Route path="/app" element={<InternalPortal />} />
           <Route path="/app/catalogo" element={<CatalogAdmin />} />
           <Route path="/arma-tu-viaje" element={<ArmaTuViaje />} />

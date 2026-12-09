@@ -11,6 +11,7 @@ const WHATSAPP_MESSAGE = "Hola, quiero cotizar un viaje. Mi nombre es:";
 const navItems = [
   { label: "Inicio", href: "/#inicio" },
   { label: "Viajes", to: "/viajes" },
+  { label: "Xcaret", to: "/xcaret" },
   { label: "Promociones", to: "/promociones" },
   { label: "Destinos", href: "/#paquetes", desktopClass: "hidden lg:inline" },
   { label: "Contacto", href: "/#contacto" },
